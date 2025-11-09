@@ -1,0 +1,6 @@
+order_id,customer_id,item,quantity,price,order_date
+1001,501,widget,2,25.00,2025-11-01
+1002,502,gadget,0,15.00,2025-11-02
+1003,503,widget,5,25.00,2025-11-03
+1004,504,widget,3,,2025-11-04
+1005,505,gizmo,1,50.00,2025-11-05

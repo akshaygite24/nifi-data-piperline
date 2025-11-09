@@ -1,0 +1,22 @@
+[ {
+  "order_id" : "1001",
+  "customer_id" : "501",
+  "item" : "widget",
+  "quantity" : "2",
+  "price" : "25.00",
+  "order_date" : "2025-11-01"
+}, {
+  "order_id" : "1003",
+  "customer_id" : "503",
+  "item" : "widget",
+  "quantity" : "5",
+  "price" : "25.00",
+  "order_date" : "2025-11-03"
+}, {
+  "order_id" : "1005",
+  "customer_id" : "505",
+  "item" : "gizmo",
+  "quantity" : "1",
+  "price" : "50.00",
+  "order_date" : "2025-11-05"
+} ]
